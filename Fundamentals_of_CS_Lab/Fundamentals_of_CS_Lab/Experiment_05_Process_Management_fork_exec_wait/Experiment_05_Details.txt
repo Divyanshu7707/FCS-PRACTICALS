@@ -1,0 +1,13 @@
+================================================================================
+FUNDAMENTALS OF COMPUTER SCIENCE - EXPERIMENT 05
+================================================================================
+
+EXPERIMENT NO.: 5
+TITLE         : Process Creation and Management using fork(), exec(), and wait()
+
+AIM:
+Write programs to create and manage processes using system calls such as fork(), exec(), and wait(). Study parent–child relationships and process lifecycle behaviour in Linux
+
+CONCEPT OVERVIEW:
+Demonstrating Unix process lifecycle and parent-child synchronization: fork() creates a duplicate child process, execvp() loads 'pwd' inside the child process image, and wait() suspends the parent until the child completes.
+================================================================================

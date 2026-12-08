@@ -1,0 +1,16 @@
+# Experiment 04: Basic and User Status Commands
+
+whoami
+id
+who
+tty
+hostname
+uname -srm
+uptime -p
+date
+cal
+free -h
+history 10
+man uname
+help pwd
+clear

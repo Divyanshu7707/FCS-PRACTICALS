@@ -1,0 +1,11 @@
+# Experiment 08: CLI Navigation, File Viewing & Help
+
+mkdir cli_demo
+cd cli_demo
+seq 1 25 > lines.txt
+head -n 5 lines.txt
+tail -n 5 lines.txt
+wc lines.txt
+wc -l lines.txt
+rm --help
+man tail

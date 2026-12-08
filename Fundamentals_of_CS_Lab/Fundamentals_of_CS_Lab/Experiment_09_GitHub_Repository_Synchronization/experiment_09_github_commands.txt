@@ -1,0 +1,11 @@
+# Experiment 09: Synchronizing Local and Remote GitHub Repositories
+
+git init
+git branch -M main
+git remote add origin https://github.com/<username>/<repository>.git
+git remote -v
+echo "Fundamentals of Computer Science Practicals" > summary.txt
+git add summary.txt
+git commit -m "Add summary.txt"
+git push -u origin main
+git pull origin main

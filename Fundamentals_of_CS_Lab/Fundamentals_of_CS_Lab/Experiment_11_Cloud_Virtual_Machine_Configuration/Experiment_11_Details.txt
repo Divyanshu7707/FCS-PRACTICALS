@@ -1,0 +1,13 @@
+================================================================================
+FUNDAMENTALS OF COMPUTER SCIENCE - EXPERIMENT 11
+================================================================================
+
+EXPERIMENT NO.: 11
+TITLE         : Creating & Configuring a Cloud-Based Virtual Machine and Executing Linux Operations
+
+AIM:
+To create and configure a cloud-based virtual machine and perform basic Linux operations on the virtual machine.
+
+CONCEPT OVERVIEW:
+Provisioning a cloud-hosted Ubuntu Linux virtual machine, configuring SSH access and firewall ports, and verifying network interfaces, SSH service status, and disk usage.
+================================================================================

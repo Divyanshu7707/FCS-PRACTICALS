@@ -1,0 +1,18 @@
+# Experiment 02: Basic Commands of Linux OS
+
+ls -l
+ls -a
+mkdir sample_dir
+cd sample_dir
+cat > info.txt
+# (enter sample text, then press Ctrl+D)
+cat info.txt
+cat -n info.txt
+less info.txt
+cp info.txt info_copy.txt
+mv info_copy.txt renamed_info.txt
+rm renamed_info.txt info.txt
+cd ..
+rmdir sample_dir
+whereis gcc
+whatis rm

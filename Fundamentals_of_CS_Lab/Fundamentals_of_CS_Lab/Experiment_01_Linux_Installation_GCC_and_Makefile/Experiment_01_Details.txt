@@ -1,0 +1,15 @@
+================================================================================
+FUNDAMENTALS OF COMPUTER SCIENCE - EXPERIMENT 01
+================================================================================
+
+EXPERIMENT NO.: 1
+TITLE         : Installation of Linux, Introduction to GCC Compiler, Time Stamping & Automating Execution using Makefile
+
+AIM:
+a) Installation: Configuration & Customisations of Linux
+b) Introduction to GCC compiler: Basics of GCC, Compilation of program, Execution of program
+c) Time stamping, Automating the execution using makefile
+
+CONCEPT OVERVIEW:
+Configuring and customizing a Linux distribution, compiling C code into an executable binary using GCC, verifying file modification timestamps with touch and stat, and automating build rules with a Makefile.
+================================================================================

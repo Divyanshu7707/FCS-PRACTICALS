@@ -1,0 +1,11 @@
+# Experiment 03: Directory-Oriented Commands
+
+pwd
+mkdir FCS_Work
+mkdir -p -v FCS_Work/Lab1/SectionA FCS_Work/Lab1/SectionB
+cd FCS_Work/Lab1
+pwd
+ls -la
+cd ../..
+rmdir -p -v FCS_Work/Lab1/SectionA
+rmdir -p -v FCS_Work/Lab1/SectionB
